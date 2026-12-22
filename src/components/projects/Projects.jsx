@@ -9,6 +9,8 @@ import LeLabo from '../../assets/projects/LeLabo.webp';
 import Portfolio from '../../assets/projects/Portfolio.webp';
 import DiscordBot from '../../assets/projects/Discord.webp';
 import Spotemoji from '../../assets/projects/Spotemoji.webp';
+import WorldWise from '../../assets/projects/WorldWise.webp';
+import Ascension from '../../assets/projects/Ascension.webp';
 
 // The main projects, shown in full
 const featured = [
@@ -71,6 +73,23 @@ const others = [
     image: LeLabo,
     ghLink: "https://github.com/Nafety/Laboratory",
     demoLink: "https://lab.nafety.online",
+  },
+  {
+    title: 'WorldWise',
+    tagline: 'A quiz to learn the flags, capitals and map of the world, and to train for GeoGuessr with languages, scripts and road signs.',
+    tags: ['JavaScript', 'PWA', 'Cloudflare', 'Mapillary'],
+    alter: 'WorldWise, a quiz home page with flag, capital and world map games',
+    image: WorldWise,
+    ghLink: "https://github.com/Nafety/WorldWise",
+    demoLink: "https://worldwise.nafety.online",
+  },
+  {
+    title: 'Ascension',
+    tagline: 'An Android running app that turns every run into a climb up a 3D mountain, camp after camp.',
+    tags: ['Android', '3D', 'Gamification', 'Running'],
+    alter: 'Ascension, a low-poly 3D hill with a trail, the next camp and a Run button',
+    image: Ascension,
+    demoLink: "https://ascension.nafety.online",
   },
   {
     title: 'Spot-emoji',
