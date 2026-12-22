@@ -86,8 +86,8 @@ const others = [
   {
     title: 'Ascension',
     tagline: 'An Android running app that turns every run into a climb up a 3D mountain, camp after camp.',
-    tags: ['Android', '3D', 'Gamification', 'Running'],
-    alter: 'Ascension, a low-poly 3D hill with a trail, the next camp and a Run button',
+    tags: ['TypeScript', 'Three.js', 'Android', 'Cloudflare Workers'],
+    alter: 'Ascension logo, an orange mountain on a night-blue background',
     image: Ascension,
     demoLink: "https://ascension.nafety.online",
   },
